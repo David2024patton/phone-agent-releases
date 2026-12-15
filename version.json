@@ -1,7 +1,7 @@
 {
-  "versionCode": 8,
-  "versionName": "0.5.0",
+  "versionCode": 9,
+  "versionName": "0.6.0",
   "apkUrl": "https://raw.githubusercontent.com/David2024patton/phone-agent-releases/main/phone-agent.apk",
   "bytes": 67806097,
-  "notes": "Thinking shows as an animated Thinking... in the status line, never as raw tags in the chat. Emoji-safe text path (raw UTF-8 bytes across the bridge). Automatic thin debug pulses to our own collector at pulse.itak.live, with an on/off switch in the app. Answer budget raised to 1024 tokens."
+  "notes": "The model menu now reads your phone first: it names the device and its memory, marks the biggest model that fits well as Recommended, warns on tight fits, and disables models the phone cannot run."
 }
