@@ -1,7 +1,7 @@
 {
-  "versionCode": 5,
-  "versionName": "0.3.1",
+  "versionCode": 6,
+  "versionName": "0.3.2",
   "apkUrl": "https://raw.githubusercontent.com/David2024patton/phone-agent-releases/main/phone-agent.apk",
   "bytes": 67797905,
-  "notes": "Fix: the engine library no longer needs libomp, which Android phones do not carry. Your model is already downloaded; this update makes it load."
+  "notes": "Fix: the bridge library now carries its C++ runtime inside it (libc++_shared was missing). Every shipped library dependency-checked this time."
 }
