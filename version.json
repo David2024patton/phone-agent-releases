@@ -1,7 +1,7 @@
 {
-  "versionCode": 6,
-  "versionName": "0.3.2",
+  "versionCode": 7,
+  "versionName": "0.4.0",
   "apkUrl": "https://raw.githubusercontent.com/David2024patton/phone-agent-releases/main/phone-agent.apk",
-  "bytes": 67797905,
-  "notes": "Fix: the bridge library now carries its C++ runtime inside it (libc++_shared was missing). Every shipped library dependency-checked this time."
+  "bytes": 67802001,
+  "notes": "First-run flow, AnythingLLM style: pick Lightweight, Balanced, or Powerful, size stated before the download, and a skip door. Your downloaded model is still found and loaded as before."
 }
