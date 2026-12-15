@@ -1,7 +1,7 @@
 {
-  "versionCode": 7,
-  "versionName": "0.4.0",
+  "versionCode": 8,
+  "versionName": "0.5.0",
   "apkUrl": "https://raw.githubusercontent.com/David2024patton/phone-agent-releases/main/phone-agent.apk",
-  "bytes": 67802001,
-  "notes": "First-run flow, AnythingLLM style: pick Lightweight, Balanced, or Powerful, size stated before the download, and a skip door. Your downloaded model is still found and loaded as before."
+  "bytes": 67806097,
+  "notes": "Thinking shows as an animated Thinking... in the status line, never as raw tags in the chat. Emoji-safe text path (raw UTF-8 bytes across the bridge). Automatic thin debug pulses to our own collector at pulse.itak.live, with an on/off switch in the app. Answer budget raised to 1024 tokens."
 }
