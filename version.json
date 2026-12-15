@@ -1,7 +1,7 @@
 {
-  "versionCode": 4,
-  "versionName": "0.3.0",
+  "versionCode": 5,
+  "versionName": "0.3.1",
   "apkUrl": "https://raw.githubusercontent.com/David2024patton/phone-agent-releases/main/phone-agent.apk",
-  "bytes": 67806097,
-  "notes": "Self-update: the app now checks this feed, downloads new builds in the background with resume, and offers a one-tap install. Background resumable model download included."
+  "bytes": 67797905,
+  "notes": "Fix: the engine library no longer needs libomp, which Android phones do not carry. Your model is already downloaded; this update makes it load."
 }
