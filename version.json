@@ -1,7 +1,7 @@
 {
-  "versionCode": 9,
-  "versionName": "0.6.0",
+  "versionCode": 10,
+  "versionName": "0.7.0",
   "apkUrl": "https://raw.githubusercontent.com/David2024patton/phone-agent-releases/main/phone-agent.apk",
-  "bytes": 67806097,
-  "notes": "The model menu now reads your phone first: it names the device and its memory, marks the biggest model that fits well as Recommended, warns on tight fits, and disables models the phone cannot run."
+  "bytes": 71283601,
+  "notes": "0.7.0: the whole app runs on the Rust core now. Same features as 0.6.0; Java is only the screen and Android calls, everything else is Rust."
 }
