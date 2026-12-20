@@ -1,7 +1,7 @@
 {
-  "versionCode": 16,
-  "versionName": "0.10.0",
+  "versionCode": 17,
+  "versionName": "0.10.1",
   "apkUrl": "https://raw.githubusercontent.com/David2024patton/phone-agent-releases/main/phone-agent.apk",
-  "bytes": 71720549,
-  "notes": "0.10.0: the AndroidHarness face replicated as the skeleton. Wired real: local chat, conversation persistence and the Chats list, model library with switching and favourites, permissions rung saving, Auto send setting, Find in chat, settings search, launch update pop-up, telemetry toggles. Everything else is a labeled slot naming its phase."
+  "bytes": 71774469,
+  "notes": "0.10.1: picture-by-picture drift fix against the real AndroidHarness captures. Context & limits is now the full tabbed sheet with the usage ring and breakdown (estimated from text length, labeled as an estimate). Settings rebuilt to the full reference list. Providers split into the list screen and the Models & providers screen, with the Add provider sheet. Local models screen and first run rebuilt to the reference shape. Chat replies render as plain full-width text, user bubbles are neutral grey, sheets are anchored floating cards like the reference. Same engine, same models; slots still name their phases honestly."
 }
