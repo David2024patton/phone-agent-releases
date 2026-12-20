@@ -1,7 +1,7 @@
 {
-  "versionCode": 12,
-  "versionName": "0.8.0",
+  "versionCode": 13,
+  "versionName": "0.9.0",
   "apkUrl": "https://raw.githubusercontent.com/David2024patton/phone-agent-releases/main/phone-agent.apk",
-  "bytes": 71324967,
-  "notes": "0.8.0: the face update. New name on the label (AlphaAide), a drawn launcher icon, and the harness-look chat home: dark screen, model chip, message bubbles, rounded input bar, utility actions in the menu. Same engine underneath. Installs over 0.7.1 in place, no uninstall needed."
+  "bytes": 71536529,
+  "notes": "First-run onboarding rebuilt to the reference standard: step bars, drawn tier icons, Recommended badge, download percent on the card, Data Handling and Privacy step. Chat home cleaned: single title, small round menu button. Same engine."
 }
