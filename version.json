@@ -1,7 +1,7 @@
 {
-  "versionCode": 17,
-  "versionName": "0.10.1",
+  "versionCode": 18,
+  "versionName": "0.10.2",
   "apkUrl": "https://raw.githubusercontent.com/David2024patton/phone-agent-releases/main/phone-agent.apk",
-  "bytes": 71774469,
-  "notes": "0.10.1: picture-by-picture drift fix against the real AndroidHarness captures. Context & limits is now the full tabbed sheet with the usage ring and breakdown (estimated from text length, labeled as an estimate). Settings rebuilt to the full reference list. Providers split into the list screen and the Models & providers screen, with the Add provider sheet. Local models screen and first run rebuilt to the reference shape. Chat replies render as plain full-width text, user bubbles are neutral grey, sheets are anchored floating cards like the reference. Same engine, same models; slots still name their phases honestly."
+  "bytes": 71852293,
+  "notes": "0.10.2: completion stage one. Home is now the drawer over the workspace surface, with real archive in the thread store, workspace grouping, and the reference row shapes (their code wins where it contradicts a capture). Context & limits gains the full Session Tokens grid and built Context, Recovery, and Limits tabs (memory and agent controls are labeled slots naming their phases). Models can be imported from a file or a pasted link, and the device subtitle gains the chip class. Replies render code chips and code block cards. The run shapes (approval card, Thoughts, Work summary, Verification) exist as shared primitives previewed in the Phase 5, 6, and 7 slots. A 1:1 mapping ledger against the AndroidHarness breakdown is in the repo docs. Same engine."
 }
