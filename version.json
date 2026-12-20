@@ -1,7 +1,7 @@
 {
-  "versionCode": 11,
-  "versionName": "0.7.1",
+  "versionCode": 12,
+  "versionName": "0.8.0",
   "apkUrl": "https://raw.githubusercontent.com/David2024patton/phone-agent-releases/main/phone-agent.apk",
-  "bytes": 71291793,
-  "notes": "0.7.1: same Rust build as 0.7.0, re-signed with the permanent AlphaAide key. Uninstall the old app once before installing; updates flow normally after that."
+  "bytes": 71324967,
+  "notes": "0.8.0: the face update. New name on the label (AlphaAide), a drawn launcher icon, and the harness-look chat home: dark screen, model chip, message bubbles, rounded input bar, utility actions in the menu. Same engine underneath. Installs over 0.7.1 in place, no uninstall needed."
 }
