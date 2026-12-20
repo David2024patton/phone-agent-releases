@@ -1,7 +1,7 @@
 {
-  "versionCode": 18,
-  "versionName": "0.10.2",
+  "versionCode": 19,
+  "versionName": "0.11.0",
   "apkUrl": "https://raw.githubusercontent.com/David2024patton/phone-agent-releases/main/phone-agent.apk",
-  "bytes": 71852293,
-  "notes": "0.10.2: completion stage one. Home is now the drawer over the workspace surface, with real archive in the thread store, workspace grouping, and the reference row shapes (their code wins where it contradicts a capture). Context & limits gains the full Session Tokens grid and built Context, Recovery, and Limits tabs (memory and agent controls are labeled slots naming their phases). Models can be imported from a file or a pasted link, and the device subtitle gains the chip class. Replies render code chips and code block cards. The run shapes (approval card, Thoughts, Work summary, Verification) exist as shared primitives previewed in the Phase 5, 6, and 7 slots. A 1:1 mapping ledger against the AndroidHarness breakdown is in the repo docs. Same engine."
+  "bytes": 72012037,
+  "notes": "0.11.0: Phase 1, the provider system. Connect a provider and chat through it: your AlphaFlux server door, any custom OpenAI-compatible endpoint, Ollama, LM Studio, and the free keyless doors (Kilo and Pollinations), plus OpenRouter, OpenAI, Groq, DeepSeek, Together, and Mistral as editable presets. Add a provider from the Providers screen or in first-run setup: pick the service, enter the address and key, test the connection, save. Keys stay on this phone, wrapped by the Android Keystore, masked everywhere, never logged. The model picker now lists each provider's models live; a provider failure is stated plainly and offers the on-device model. Same local engine. Not yet device-verified: the first on-phone check is yours."
 }
