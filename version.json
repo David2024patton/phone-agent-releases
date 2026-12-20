@@ -1,7 +1,7 @@
 {
-  "versionCode": 20,
-  "versionName": "0.12.0",
+  "versionCode": 21,
+  "versionName": "0.13.0",
   "apkUrl": "https://raw.githubusercontent.com/David2024patton/phone-agent-releases/main/phone-agent.apk",
-  "bytes": 72159493,
-  "notes": "0.12.0: Phase 2, the router. On the free shelf (Kilo and Pollinations), a door that hits its limit or stops answering now hands the conversation to the next door on its own: quota switches at once, ordinary rate limits retry the same door twice first, a door that does not start answering in 6 seconds rests for 30 seconds, and a failure after the answer has started never switches (the partial stands and the failure is stated). When the shelf is dry the on-device model answers, with a plain marker when the conversation is longer than its window. Every switch is written in the diagnostics. A model you picked yourself in the picker is never switched away from silently; its failure pop-up gains a Try the free shelf button. The Fallbacks card in Models & providers is now the router surface: on/off, shelf order with per-door switches, and the switch rules shown as themselves. The Providers screen marks the door currently serving when the router moved it, and the chat meta row names the model that actually answered."
+  "bytes": 72544517,
+  "notes": "0.13.0: Phase 3, the model library and catalog. The models.dev catalog is wired in: real context windows, max reply, and capability flags for the whole shelf now reach the model picker, the router (which can finally window-skip any shelf model, not just shipped defaults), and Context & limits. The catalog is cached on the phone with a bundled snapshot for the free shelf, and its age is shown where its numbers are used. Picker search reaches across the whole catalog, the Thinking-only filter is real, and a provider answer can carry a list-price estimate marked est. when the service reported usage. Same engine, same local models. Not yet device-verified: the first on-phone check is yours."
 }
