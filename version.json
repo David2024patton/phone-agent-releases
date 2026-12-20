@@ -1,7 +1,7 @@
 {
-  "versionCode": 13,
-  "versionName": "0.9.0",
+  "versionCode": 14,
+  "versionName": "0.9.1",
   "apkUrl": "https://raw.githubusercontent.com/David2024patton/phone-agent-releases/main/phone-agent.apk",
   "bytes": 71536529,
-  "notes": "First-run onboarding rebuilt to the reference standard: step bars, drawn tier icons, Recommended badge, download percent on the card, Data Handling and Privacy step. Chat home cleaned: single title, small round menu button. Same engine."
+  "notes": "0.9.1: the recommendation is now speed-first. The Balanced model typed too slow on David's phone, so Lightweight now carries the Recommended badge on phones like his: it types the fastest on the phone itself. Same three models, same engine, same memory fit verdicts. Each tier card now also says plainly how fast that tier types."
 }
