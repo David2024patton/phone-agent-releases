@@ -1,7 +1,7 @@
 {
-  "versionCode": 14,
-  "versionName": "0.9.1",
+  "versionCode": 15,
+  "versionName": "0.9.2",
   "apkUrl": "https://raw.githubusercontent.com/David2024patton/phone-agent-releases/main/phone-agent.apk",
-  "bytes": 71536529,
-  "notes": "0.9.1: the recommendation is now speed-first. The Balanced model typed too slow on David's phone, so Lightweight now carries the Recommended badge on phones like his: it types the fastest on the phone itself. Same three models, same engine, same memory fit verdicts. Each tier card now also says plainly how fast that tier types."
+  "bytes": 71544721,
+  "notes": "0.9.2: updates now announce themselves. When the app opens and a newer version is waiting, a pop-up names the version and shows these notes, with Update now or Later. Update now runs the same updater as the menu item; Later puts it away until a later launch. A failed check stays silent. Same engine."
 }
