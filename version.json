@@ -1,7 +1,7 @@
 {
-  "versionCode": 15,
-  "versionName": "0.9.2",
+  "versionCode": 16,
+  "versionName": "0.10.0",
   "apkUrl": "https://raw.githubusercontent.com/David2024patton/phone-agent-releases/main/phone-agent.apk",
-  "bytes": 71544721,
-  "notes": "0.9.2: updates now announce themselves. When the app opens and a newer version is waiting, a pop-up names the version and shows these notes, with Update now or Later. Update now runs the same updater as the menu item; Later puts it away until a later launch. A failed check stays silent. Same engine."
+  "bytes": 71720549,
+  "notes": "0.10.0: the AndroidHarness face replicated as the skeleton. Wired real: local chat, conversation persistence and the Chats list, model library with switching and favourites, permissions rung saving, Auto send setting, Find in chat, settings search, launch update pop-up, telemetry toggles. Everything else is a labeled slot naming its phase."
 }
