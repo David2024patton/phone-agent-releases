@@ -1,7 +1,7 @@
 {
-  "versionCode": 19,
-  "versionName": "0.11.0",
+  "versionCode": 20,
+  "versionName": "0.12.0",
   "apkUrl": "https://raw.githubusercontent.com/David2024patton/phone-agent-releases/main/phone-agent.apk",
-  "bytes": 72012037,
-  "notes": "0.11.0: Phase 1, the provider system. Connect a provider and chat through it: your AlphaFlux server door, any custom OpenAI-compatible endpoint, Ollama, LM Studio, and the free keyless doors (Kilo and Pollinations), plus OpenRouter, OpenAI, Groq, DeepSeek, Together, and Mistral as editable presets. Add a provider from the Providers screen or in first-run setup: pick the service, enter the address and key, test the connection, save. Keys stay on this phone, wrapped by the Android Keystore, masked everywhere, never logged. The model picker now lists each provider's models live; a provider failure is stated plainly and offers the on-device model. Same local engine. Not yet device-verified: the first on-phone check is yours."
+  "bytes": 72159493,
+  "notes": "0.12.0: Phase 2, the router. On the free shelf (Kilo and Pollinations), a door that hits its limit or stops answering now hands the conversation to the next door on its own: quota switches at once, ordinary rate limits retry the same door twice first, a door that does not start answering in 6 seconds rests for 30 seconds, and a failure after the answer has started never switches (the partial stands and the failure is stated). When the shelf is dry the on-device model answers, with a plain marker when the conversation is longer than its window. Every switch is written in the diagnostics. A model you picked yourself in the picker is never switched away from silently; its failure pop-up gains a Try the free shelf button. The Fallbacks card in Models & providers is now the router surface: on/off, shelf order with per-door switches, and the switch rules shown as themselves. The Providers screen marks the door currently serving when the router moved it, and the chat meta row names the model that actually answered."
 }
