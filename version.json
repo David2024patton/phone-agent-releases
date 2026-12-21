@@ -1,7 +1,7 @@
 {
-  "versionCode": 35,
-  "versionName": "0.27.0",
+  "versionCode": 36,
+  "versionName": "0.28.0",
   "apkUrl": "https://raw.githubusercontent.com/David2024patton/phone-agent-releases/main/phone-agent.apk",
   "bytes": 104568726,
-  "notes": "The right-hand task menu now shows who you are signed in as: one row per signed-in forge with its own logo and your account name, or a Sign in row when nothing is signed in."
+  "notes": "The circle around the logo is gone: the workspace hero is now just your emblem, and the emblem itself moves. It pulses in small steps while idle, steps quicker while a job runs, grows and lifts with your voice while you dictate or a reply is spoken, and compresses when tapped."
 }
