@@ -1,7 +1,7 @@
 {
-  "versionCode": 34,
-  "versionName": "0.26.0",
+  "versionCode": 35,
+  "versionName": "0.27.0",
   "apkUrl": "https://raw.githubusercontent.com/David2024patton/phone-agent-releases/main/phone-agent.apk",
   "bytes": 104568726,
-  "notes": "Real logos for GitHub, GitLab, Forgejo, Bitbucket, Azure DevOps and SourceHut in the sign-in list and everywhere those forges appear. The right-hand task menu scrolls now: it is capped at the screen height and every row down to Undo file changes can be reached."
+  "notes": "The right-hand task menu now shows who you are signed in as: one row per signed-in forge with its own logo and your account name, or a Sign in row when nothing is signed in."
 }
