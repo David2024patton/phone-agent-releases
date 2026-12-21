@@ -1,7 +1,7 @@
 {
-  "versionCode": 27,
-  "versionName": "0.19.0",
+  "versionCode": 28,
+  "versionName": "0.20.0",
   "apkUrl": "https://raw.githubusercontent.com/David2024patton/phone-agent-releases/main/phone-agent.apk",
-  "bytes": 74880031,
-  "notes": "New build."
+  "bytes": 103548029,
+  "notes": "0.20.0: the model gets eyes and ears. LFM3-Omni joins the library as a pair (model plus vision and audio file); attach a photo or audio clip in chat and it answers about what it sees and hears, on-device. Sign-in button now opens the sign-in list itself. Icon is transparent. The workspace emblem is alive and mechanical: stepped ring, locking plates, seam scan; faster while the model thinks, answers a tap with a plate press. Fence fix: unclassified tool calls are refused."
 }
