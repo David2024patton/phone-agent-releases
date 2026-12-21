@@ -1,7 +1,7 @@
 {
-  "versionCode": 36,
-  "versionName": "0.28.0",
+  "versionCode": 37,
+  "versionName": "0.29.0",
   "apkUrl": "https://raw.githubusercontent.com/David2024patton/phone-agent-releases/main/phone-agent.apk",
   "bytes": 104568726,
-  "notes": "The circle around the logo is gone: the workspace hero is now just your emblem, and the emblem itself moves. It pulses in small steps while idle, steps quicker while a job runs, grows and lifts with your voice while you dictate or a reply is spoken, and compresses when tapped."
+  "notes": "Your own messages are blue now, with white text, so you can tell your words from the replies at a glance. Replies stay plain under the AlphaAide label. The standing instructions also tell the model never to use em dashes or double hyphens, the rule you set for everything of yours."
 }
