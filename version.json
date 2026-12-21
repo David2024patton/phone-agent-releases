@@ -1,7 +1,7 @@
 {
-  "versionCode": 22,
-  "versionName": "0.14.0",
+  "versionCode": 23,
+  "versionName": "0.15.0",
   "apkUrl": "https://raw.githubusercontent.com/David2024patton/phone-agent-releases/main/phone-agent.apk",
-  "bytes": 72684031,
-  "notes": "0.14.0: Phase 4 close-out. Chats can carry their own model now: open the model picker inside a chat and the scope chip chooses All chats or This chat; a per-chat pick shows in the header and the chat row, and the router treats it as that chat's pinned pick. Chat rows gain Pin (pinned chats group at the top), Rename, Chat details, and multi-select with Archive and Delete. Answers can be saved from the meta row; the drawer's Saved chip opens the Saved surface with search. Pals are in: a Pal is a brain, a system prompt, a tool set, and an approval strictness, with Aide, Coder, and Researcher built in; the active Pal lands on new chats and its prompt reaches the model on the local, remote, and routed paths. Tool sets are stored data only until the tool phases; every Pal carries none and the editor says so. New drawn icons for compose, widgets, and phone. Same engine. Not yet device-verified: the first on-phone check is yours."
+  "bytes": 72991231,
+  "notes": "Phase 5: the agent loop. Code chats are now agent runs with pause, resume, and stop; plan mode and dual planning; context assembly and compaction under the standing order; the blank-list layout fault fixed at the shared root. Runs on the phone are not device-verified yet."
 }
