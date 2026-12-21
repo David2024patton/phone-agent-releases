@@ -1,7 +1,7 @@
 {
-  "versionCode": 23,
-  "versionName": "0.15.0",
+  "versionCode": 24,
+  "versionName": "0.16.0",
   "apkUrl": "https://raw.githubusercontent.com/David2024patton/phone-agent-releases/main/phone-agent.apk",
-  "bytes": 72991231,
-  "notes": "Phase 5: the agent loop. Code chats are now agent runs with pause, resume, and stop; plan mode and dual planning; context assembly and compaction under the standing order; the blank-list layout fault fixed at the shared root. Runs on the phone are not device-verified yet."
+  "bytes": 73142783,
+  "notes": "0.16.0: GitHub sign-in. The GitHub button now opens a real connector screen: sign in with GitHub's device code flow (the app shows a code, you approve it at github.com/login/device), token stored only in the Android Keystore vault, scopes repo and read:user with the plain note that the repo scope covers writing at GitHub's side while this app builds no writing tools. Eight GitHub read tools (repos, files, issues, pull requests, workflow runs) join the agent loop when a job mentions GitHub. Not yet device-verified: the first full sign-in on your phone, with your own GitHub approval, is the remaining proof; the code request and polling are proven live."
 }
