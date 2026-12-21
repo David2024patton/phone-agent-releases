@@ -1,7 +1,7 @@
 {
-  "versionCode": 39,
-  "versionName": "0.31.0",
+  "versionCode": 40,
+  "versionName": "0.32.0",
   "apkUrl": "https://raw.githubusercontent.com/David2024patton/phone-agent-releases/main/phone-agent.apk",
-  "bytes": 104576918,
-  "notes": "Your app is called Alpha83 now: your coinage, Alpha plus your birth year, picked after the name hunt. The new name shows on the launcher, over replies, in settings and the guide, in notifications, and in the instructions the model is given. Nothing under the hood changed: same signing key, same update feed, same sign-ins and saved keys, so this installs over the top and everything you set up keeps working."
+  "bytes": 104581014,
+  "notes": "Three fixes: the update installer failure is fixed (each update downloads into its own part file, the finished file must match the feed size exactly and parse as this app before the install prompt, and a bad file gets a plain message instead of a raw installer error); suggestion cards now send their text as the first message of the new chat; and the workspace emblem is about double its old size, under a named setting."
 }
