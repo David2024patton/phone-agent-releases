@@ -1,7 +1,7 @@
 {
-  "versionCode": 38,
-  "versionName": "0.30.0",
+  "versionCode": 39,
+  "versionName": "0.31.0",
   "apkUrl": "https://raw.githubusercontent.com/David2024patton/phone-agent-releases/main/phone-agent.apk",
-  "bytes": 104572822,
-  "notes": "The vector twin hero: your emblem redrawn as 21 named vector pieces that move on their own. Plates step at idle and while a job runs, the edges and seams ride your voice at different rates, and a tap compresses it. Your launcher icon and your original artwork are unchanged; the twin is the hero only."
+  "bytes": 104576918,
+  "notes": "Your app is called Alpha83 now: your coinage, Alpha plus your birth year, picked after the name hunt. The new name shows on the launcher, over replies, in settings and the guide, in notifications, and in the instructions the model is given. Nothing under the hood changed: same signing key, same update feed, same sign-ins and saved keys, so this installs over the top and everything you set up keeps working."
 }
