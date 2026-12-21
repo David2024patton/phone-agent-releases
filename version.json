@@ -1,7 +1,7 @@
 {
-  "versionCode": 30,
-  "versionName": "0.22.0",
+  "versionCode": 31,
+  "versionName": "0.23.0",
   "apkUrl": "https://raw.githubusercontent.com/David2024patton/phone-agent-releases/main/phone-agent.apk",
-  "bytes": 103957712,
-  "notes": "Hands that act: seven verified gestures behind your permission rules, the emergency stop and watchdog, a second screen ready for Shizuku, and capture thumbnails inside run cards."
+  "bytes": 104240572,
+  "notes": "New build."
 }
