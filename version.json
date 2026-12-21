@@ -1,7 +1,7 @@
 {
-  "versionCode": 32,
-  "versionName": "0.24.0",
+  "versionCode": 33,
+  "versionName": "0.25.0",
   "apkUrl": "https://raw.githubusercontent.com/David2024patton/phone-agent-releases/main/phone-agent.apk",
-  "bytes": 104441276,
-  "notes": "0.24.0: Playbooks (skills) arrive. The assistant can load short approved guides for an app or a job: ten built-in app playbooks ship (Settings, Files, Calendar, Photos, Chrome, Gmail, Messages, YouTube, Maps, WhatsApp), and your own playbooks install only after you read what they name and approve them, pinned to the exact text you approved. The skills index rides in every chat under its budget cap and pages when the list grows."
+  "bytes": 104564156,
+  "notes": "Talk to it, and it talks back. Tap the microphone in the message box, speak, and tap again: your words go as sound to your own transcription door on your server and come back as text in the message box, filling in as each spoken piece finishes. Replies gain a speak button, and the new Voice & speech settings carry a speak-replies switch, the speech voice and speed, the transcription road choice, and a button that checks the door answers. The emblem on the workspace home now moves with your voice while you dictate and with the app's speech while it talks. On-device transcription arrives in part two, once the update feed moves; this build transcribes through your server door."
 }
