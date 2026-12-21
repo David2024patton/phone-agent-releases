@@ -1,7 +1,7 @@
 {
-  "versionCode": 29,
-  "versionName": "0.21.0",
+  "versionCode": 30,
+  "versionName": "0.22.0",
   "apkUrl": "https://raw.githubusercontent.com/David2024patton/phone-agent-releases/main/phone-agent.apk",
-  "bytes": 103732432,
-  "notes": "0.21.0: the assistant can look at the screen, read-only. Blocked apps always masked, screenshots always ask first. Bold replies, per-chat model truth on restore, Photos and audio switch, emblem works during agent runs."
+  "bytes": 103957712,
+  "notes": "Hands that act: seven verified gestures behind your permission rules, the emergency stop and watchdog, a second screen ready for Shizuku, and capture thumbnails inside run cards."
 }
