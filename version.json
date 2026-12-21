@@ -1,7 +1,7 @@
 {
-  "versionCode": 24,
-  "versionName": "0.16.0",
+  "versionCode": 25,
+  "versionName": "0.17.0",
   "apkUrl": "https://raw.githubusercontent.com/David2024patton/phone-agent-releases/main/phone-agent.apk",
-  "bytes": 73142783,
-  "notes": "0.16.0: GitHub sign-in. The GitHub button now opens a real connector screen: sign in with GitHub's device code flow (the app shows a code, you approve it at github.com/login/device), token stored only in the Android Keystore vault, scopes repo and read:user with the plain note that the repo scope covers writing at GitHub's side while this app builds no writing tools. Eight GitHub read tools (repos, files, issues, pull requests, workflow runs) join the agent loop when a job mentions GitHub. Not yet device-verified: the first full sign-in on your phone, with your own GitHub approval, is the remaining proof; the code request and polling are proven live."
+  "bytes": 73773567,
+  "notes": "Connect to all the other forges: GitLab, Forgejo/Gitea/Codeberg, Bitbucket, Azure DevOps, and SourceHut join GitHub under Settings, Integrations, each with its sign-in door, health check, and read tools. No write tools anywhere. GitLab's sign-in is still being set up: its app registration is not finished, so its sheet says so plainly instead of showing a code. The token forges are proven from recorded API shapes; their first signed-in proof is you pasting a token on your phone. Radicle is not included on purpose: it has no accounts or sign-in to connect to."
 }
