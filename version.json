@@ -1,7 +1,7 @@
 {
-  "versionCode": 33,
-  "versionName": "0.25.0",
+  "versionCode": 34,
+  "versionName": "0.26.0",
   "apkUrl": "https://raw.githubusercontent.com/David2024patton/phone-agent-releases/main/phone-agent.apk",
-  "bytes": 104564156,
-  "notes": "Talk to it, and it talks back. Tap the microphone in the message box, speak, and tap again: your words go as sound to your own transcription door on your server and come back as text in the message box, filling in as each spoken piece finishes. Replies gain a speak button, and the new Voice & speech settings carry a speak-replies switch, the speech voice and speed, the transcription road choice, and a button that checks the door answers. The emblem on the workspace home now moves with your voice while you dictate and with the app's speech while it talks. On-device transcription arrives in part two, once the update feed moves; this build transcribes through your server door."
+  "bytes": 104568726,
+  "notes": "Real logos for GitHub, GitLab, Forgejo, Bitbucket, Azure DevOps and SourceHut in the sign-in list and everywhere those forges appear. The right-hand task menu scrolls now: it is capped at the screen height and every row down to Undo file changes can be reached."
 }
