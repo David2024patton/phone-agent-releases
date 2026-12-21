@@ -1,7 +1,7 @@
 {
-  "versionCode": 26,
-  "versionName": "0.18.0",
+  "versionCode": 27,
+  "versionName": "0.19.0",
   "apkUrl": "https://raw.githubusercontent.com/David2024patton/phone-agent-releases/main/phone-agent.apk",
-  "bytes": 74429471,
-  "notes": "Tools are here: twelve tools for code runs (calculate, date and time, guarded web page reading, safe HTML, web search, draft email and text, phone time, alarm, reminder, open app, approximate location), each with its own switch and a proof card in the chat. GitLab sign-in works now, the app has its new logo, and the chat screen lost its top title bar. Still owed: the supervised on-phone proof with David (drafted email, alarm, and web search in one conversation), step 7 of the tools stage."
+  "bytes": 74880031,
+  "notes": "New build."
 }
