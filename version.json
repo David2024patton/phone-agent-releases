@@ -1,7 +1,7 @@
 {
-  "versionCode": 44,
-  "versionName": "0.36.0",
+  "versionCode": 45,
+  "versionName": "0.36.1",
   "apkUrl": "https://raw.githubusercontent.com/David2024patton/phone-agent-releases/main/phone-agent.apk",
   "bytes": 103933930,
-  "notes": "The app has a workspace now. In Code mode the model can list and read files in the app's own workspace folder, and, when you turn them on in the Tools screen and allow each call, write files, edit them, and run shell commands in that folder only. A path that tries to leave the folder is refused, with the reason shown on the card. And if a model only writes a tool call as text instead of really calling it, the run now says so plainly instead of pretending the work ran."
+  "notes": "Three fixes in the work cards. File paths in tool results print the short workspace form again, like alpha.txt, not a long doubled folder path. A tool call you approve is now recorded exactly once in the run record, not twice. And a folded group of calls opens the records it folds, instead of saying no records were kept."
 }
