@@ -1,7 +1,8 @@
 {
-  "versionCode": 48,
-  "versionName": "0.36.4",
+  "versionCode": 49,
+  "versionName": "0.36.5",
   "apkUrl": "https://raw.githubusercontent.com/David2024patton/phone-agent-releases/main/phone-agent.apk",
-  "bytes": 103954410,
-  "notes": "The top bars are simpler: the GitHub shortcut, the folder button, and the Thinking pill are gone. Thinking now lives in the model picker, at the bottom over the current model line, and it applies for all chats or for this chat only. With Thinking off, API models get the thinking-off signal in their requests. Sign-in still lives in the quick menu and in Settings."
+  "bytes": 103958506,
+  "notes": "Two trust fixes. Code runs now really carry every standing part they are charged for: the skills list and your recalled memories ride in the run's opening message, figured from the words themselves, and a budget trim cuts the words to match. The updater now checks what it downloads: each update file is matched against the fingerprint the feed publishes and against this app's own signing key, and a file that fails either check is refused with a plain popup and deleted.",
+  "sha256": "11de98035031e021129d2837d873014c7dc1d39219962993462fcb8059e70e46"
 }
