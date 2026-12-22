@@ -1,7 +1,7 @@
 {
-  "versionCode": 40,
-  "versionName": "0.32.0",
+  "versionCode": 41,
+  "versionName": "0.33.0",
   "apkUrl": "https://raw.githubusercontent.com/David2024patton/phone-agent-releases/main/phone-agent.apk",
-  "bytes": 104581014,
-  "notes": "Three fixes: the update installer failure is fixed (each update downloads into its own part file, the finished file must match the feed size exactly and parse as this app before the install prompt, and a bad file gets a plain message instead of a raw installer error); suggestion cards now send their text as the first message of the new chat; and the workspace emblem is about double its old size, under a named setting."
+  "bytes": 104585110,
+  "notes": "One fix: Code mode runs against a model whose context window the app does not know, like your own AlphaSi door, died instantly with a token count error. The app was holding back a fixed 24,192 tokens for the conversation and the answer, more than the whole 8,192 window it assumed. Those hold-backs now scale to the window, so a first message in Code mode starts the run, and a window that is truly too small now says to pick a model with a bigger context window."
 }
