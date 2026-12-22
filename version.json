@@ -1,7 +1,7 @@
 {
-  "versionCode": 42,
-  "versionName": "0.34.0",
+  "versionCode": 43,
+  "versionName": "0.35.0",
   "apkUrl": "https://raw.githubusercontent.com/David2024patton/phone-agent-releases/main/phone-agent.apk",
-  "bytes": 104597398,
-  "notes": "Your new logo is in: the launcher icon is your new emblem with the silver 83, and the hero emblem on the workspace home carries the 83 too, moving with the middle of the emblem. Nothing else changed."
+  "bytes": 104671210,
+  "notes": "The hero on the workspace home is now your actual logo image, the shaded emblem with the 83, moving as one piece the way it did before the vector version: it pulses on its own, talks with the voice level, and compresses when you tap it. The launcher icon is unchanged. Nothing else changed."
 }
