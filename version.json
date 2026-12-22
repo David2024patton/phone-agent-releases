@@ -1,7 +1,7 @@
 {
-  "versionCode": 47,
-  "versionName": "0.36.3",
+  "versionCode": 48,
+  "versionName": "0.36.4",
   "apkUrl": "https://raw.githubusercontent.com/David2024patton/phone-agent-releases/main/phone-agent.apk",
   "bytes": 103954410,
-  "notes": "The app now knows your words often come from dictation. Every chat and every run carries a standing note telling the model your words are a voice transcript: read jumbled words by context, stay on the task, ask one short question only when two readings would lead to different work, and act on a clear reading without fuss. You can turn it off on the Voice and speech screen, under Dictation robustness."
+  "notes": "The top bars are simpler: the GitHub shortcut, the folder button, and the Thinking pill are gone. Thinking now lives in the model picker, at the bottom over the current model line, and it applies for all chats or for this chat only. With Thinking off, API models get the thinking-off signal in their requests. Sign-in still lives in the quick menu and in Settings."
 }
