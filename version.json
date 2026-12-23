@@ -1,8 +1,8 @@
 {
-  "versionCode": 49,
-  "versionName": "0.36.5",
+  "versionCode": 50,
+  "versionName": "0.36.6",
   "apkUrl": "https://raw.githubusercontent.com/David2024patton/phone-agent-releases/main/phone-agent.apk",
-  "bytes": 103958506,
-  "notes": "Two trust fixes. Code runs now really carry every standing part they are charged for: the skills list and your recalled memories ride in the run's opening message, figured from the words themselves, and a budget trim cuts the words to match. The updater now checks what it downloads: each update file is matched against the fingerprint the feed publishes and against this app's own signing key, and a file that fails either check is refused with a plain popup and deleted.",
-  "sha256": "11de98035031e021129d2837d873014c7dc1d39219962993462fcb8059e70e46"
+  "bytes": 103970794,
+  "notes": "The harness now keeps the no em dash rule itself. A new output rules filter cleans em dashes and double hyphens out of reply prose before it renders, while code, links, and file paths are never touched. Speech reads the same cleaned text. Two switches live on the Voice and speech screen: Output rules, and No em dashes in replies. Also in this build, the signing password moved out of the project files into a private file on the build machine; nothing about the app changes with that.",
+  "sha256": "2977becd89c3f384b2c86660430487205512e258061157f3df6d3ebfbb137f41"
 }
