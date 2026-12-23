@@ -1,8 +1,8 @@
 {
-  "versionCode": 50,
-  "versionName": "0.36.6",
+  "versionCode": 51,
+  "versionName": "0.36.7",
   "apkUrl": "https://raw.githubusercontent.com/David2024patton/phone-agent-releases/main/phone-agent.apk",
-  "bytes": 103970794,
-  "notes": "The harness now keeps the no em dash rule itself. A new output rules filter cleans em dashes and double hyphens out of reply prose before it renders, while code, links, and file paths are never touched. Speech reads the same cleaned text. Two switches live on the Voice and speech screen: Output rules, and No em dashes in replies. Also in this build, the signing password moved out of the project files into a private file on the build machine; nothing about the app changes with that.",
-  "sha256": "2977becd89c3f384b2c86660430487205512e258061157f3df6d3ebfbb137f41"
+  "bytes": 104060906,
+  "notes": "Parity batch 1: Pals are full agents now. A Pal carries knowledge files and answers in chat with the passage and its citation, plus description, persona, thinking level, capability toggles, memory mode, and skill snapshots. Start a chat with any Pal from its row; the chat keeps a snapshot of that Pal's setup. Duplicate a Pal from its menu. Your Pal library caps at 24.",
+  "sha256": "598af4f8ea333cda0501eff301f799ead4f2658155fa58fee90652c934dab12c"
 }
