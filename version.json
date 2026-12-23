@@ -1,8 +1,8 @@
 {
-  "versionCode": 51,
-  "versionName": "0.36.7",
+  "versionCode": 52,
+  "versionName": "0.36.8",
   "apkUrl": "https://raw.githubusercontent.com/David2024patton/phone-agent-releases/main/phone-agent.apk",
   "bytes": 104060906,
-  "notes": "Parity batch 1: Pals are full agents now. A Pal carries knowledge files and answers in chat with the passage and its citation, plus description, persona, thinking level, capability toggles, memory mode, and skill snapshots. Start a chat with any Pal from its row; the chat keeps a snapshot of that Pal's setup. Duplicate a Pal from its menu. Your Pal library caps at 24.",
-  "sha256": "598af4f8ea333cda0501eff301f799ead4f2658155fa58fee90652c934dab12c"
+  "notes": "The update feed moves home to David's own server. This build carries the new feed address, and installs that never changed the feed setting are switched over on their own; an address you set yourself is left alone. From here on, updates publish to the server door, and the GitHub feed stays at this build as the bridge. Nothing else changes.",
+  "sha256": "aaf9c3adeac6e9438023a909f18c18e5af011f51d3a14571cd2f8dc94b836bf9"
 }
